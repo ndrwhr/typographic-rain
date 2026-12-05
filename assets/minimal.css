@@ -572,10 +572,6 @@ div.context p.description {
 div.context.less p.description {
   display: none;
 }
-/* line 52, ../scss/minimal.scss */
-div.context div.social {
-  margin-bottom: 5px;
-}
 /* line 56, ../scss/minimal.scss */
 div.context a.context-control {
   display: block;
